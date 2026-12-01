@@ -2,6 +2,12 @@
 
 ## Setup
 
+Use Node.js 22.12+ (CI uses Node 22). Chokidar remains on v3 because the
+watcher uses glob patterns; upgrading it requires a separate watcher migration.
+
+Run `npm ci`, `npm test`, and `npm run test:coverage` before submitting changes.
+Tests use separate temporary vaults per test file to avoid concurrent cache deletion.
+
 ```bash
 git clone https://github.com/chirag127/mdv-mcp.git
 cd mdv-mcp

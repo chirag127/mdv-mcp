@@ -6,7 +6,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/chirag127/mdv-mcp?style=flat)](https://github.com/chirag127/mdv-mcp/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/chirag127/mdv-mcp)](https://github.com/chirag127/mdv-mcp/commits)
 [![npm](https://img.shields.io/npm/v/@chirag127/mdv-mcp)](https://www.npmjs.com/package/@chirag127/mdv-mcp)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E=18-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-%3E=22.12-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 
 ## What it is / why it exists
 
@@ -57,7 +57,7 @@ flowchart LR
 
 ## Tech stack
 
-- **Node.js** (ESM, `>=18`)
+- **Node.js** (ESM, `>=22.12.0`)
 - [`@modelcontextprotocol/sdk`](https://github.com/modelcontextprotocol/typescript-sdk), `zod`
 - `gray-matter` (frontmatter), `chokidar` (file watcher)
 - NVIDIA NIM embeddings API (optional)

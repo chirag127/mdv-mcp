@@ -5,8 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import fs from "node:fs";
 
-const TEST_ROOT = path.join(os.tmpdir(), "mdv-mcp-test-vault");
-fs.mkdirSync(TEST_ROOT, { recursive: true });
+const TEST_ROOT = fs.mkdtempSync(path.join(os.tmpdir(), "mdv-mcp-test-vault-"));
 
 process.env.VAULT_ROOT = TEST_ROOT;
 process.env.MDV_CACHE_DIR = path.join(TEST_ROOT, ".mdv-cache");

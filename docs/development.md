@@ -2,6 +2,11 @@
 
 ## Setup
 
+Use Node.js 22.12+ (CI uses Node 22). Vitest 5 supports Node 22.12+, 24,
+and 26+; use a supported LTS release for development.
+Tests use separate temporary vaults per test file to avoid concurrent cache deletion.
+Run `npm ci`, `npm test`, and `npm run test:coverage` before submitting changes.
+
 ```bash
 git clone https://github.com/chirag127/mdv-mcp.git
 cd mdv-mcp

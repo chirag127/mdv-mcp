@@ -50,12 +50,12 @@
   "homepage": "https://mdv-mcp.oriz.in",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "chokidar": "^6.0.0",
+    "chokidar": "^3.6.0",
     "gray-matter": "^4.0.3",
     "zod": "^4.6.7"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.1.1",
